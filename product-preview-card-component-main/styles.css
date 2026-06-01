@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Montserrat:wght@500;700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(30, 38%, 92%);
+}
+main{
+    display: grid;
+    grid-template-columns: repeat(2,minmax(00,320px));
+    padding: 1.52rem;
+    justify-content: center;
+    
+    width: 100%;
+    height: 100vh;
+   
+}
+
+.col-divs{
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.perfume{
+    width: 100%;
+    height: 100%;
+    max-width: 320px;
+    object-fit: cover;  /* Prevents the image from stretching or distorting */
+    border-top-left-radius: 20px;    /* Only round the outer-left corners */
+    border-bottom-left-radius: 20px;
+}
+.div-2{
+    background-color: white;
+    color: hsl(212, 21%, 14%);
+    padding: 2rem;  /* Gives padding inside the text box */
+    border-top-right-radius: 20px;   /* Only round the outer-right corners */
+    border-bottom-right-radius: 20px;
+    justify-content: space-between;  /* Spaced content beautifully */
+}
+.btn-div{
+    
+    width: 100%;
+}
+.add-btn{
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem; /* Automatically creates perfect spacing between icon and text */
+
+    /* 2. Visual Styles */
+    background-color: hsl(158, 42%, 18%);
+    color: white;
+    width: 100%;
+    border: none;
+    padding: 0.9rem; /* Slightly increased padding for a more comfortable click target */
+    border-radius: 8px;
+   
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.image {
+    display: block; /* Removes any default inline baseline spacing */
+    width: 18px;    /* Forces explicit sizing match for your SVG */
+    height: 18px;
+}
+
+.price-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.price-div h1{
+    font-family: 'Fraunces', serif;
+    font-weight: 700; /* Matches the weight imported */
+    color: hsl(158, 36%, 37%);
+}
+.price-div p{
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+}
+.second-p{
+    color: hsl(228, 12%, 48%);
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+body, p, button {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500; 
+}
+.first-p{
+    color: hsl(228, 12%, 48%);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
